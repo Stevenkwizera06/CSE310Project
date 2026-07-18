@@ -1,0 +1,6 @@
+# Requirements file for World Population Data Analyzer
+# This project is built using only standard Python 3 libraries.
+# No external packages (like pandas or numpy) are required, keeping installation simple.
+#
+# You can run the application directly using:
+# python main.py
